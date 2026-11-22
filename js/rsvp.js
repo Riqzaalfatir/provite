@@ -1087,17 +1087,25 @@ function renderGuestTexts() {
     $("#rsvpGuestName").textContent = name;
   }
 
-  // Prioritaskan tanggal penutupan dari Event API
-  const date = s.data?.dataEvent?.closeRSVPDate;
+  // Prioritaskan tanggal penutupan RSVP berdasarkan batch tamu
+  const date =
+    guest.closeRSVPDate ||
+    s.data?.dataEvent?.closeRSVPDate;
 
   if (date) {
-    const match = String(date).match(/^(\d{4})-(\d{2})-(\d{2})/);
+    const match = String(date).match(
+      /^(\d{4})-(\d{2})-(\d{2})/
+    );
 
     if (match) {
       const [, year, month, day] = match;
 
       const parsed = new Date(
-        Date.UTC(Number(year), Number(month) - 1, Number(day))
+        Date.UTC(
+          Number(year),
+          Number(month) - 1,
+          Number(day)
+        )
       );
 
       $("#rsvpDueDate").textContent =
@@ -1114,9 +1122,14 @@ function renderGuestTexts() {
 
 
 function isClosed(event) {
-  if (!event?.closeRSVPDate) return false;
+  // Prioritaskan deadline RSVP dari Guest API (sesuai batch)
+  const rawDate =
+    s.guestData?.closeRSVPDate ||
+    event?.closeRSVPDate;
 
-  const raw = String(event.closeRSVPDate);
+  if (!rawDate) return false;
+
+  const raw = String(rawDate);
 
   const normalized = /(?:Z|[+-]\d{2}:\d{2})$/i.test(raw)
     ? raw

@@ -1415,6 +1415,10 @@ video {
   height: 100vh;
 }
 
+.h-\[538px\] {
+  height: 538px;
+}
+
 .max-h-\[220px\] {
   max-height: 220px;
 }
@@ -2192,6 +2196,11 @@ video {
 .object-bottom {
   -o-object-position: bottom;
      object-position: bottom;
+}
+
+.object-center {
+  -o-object-position: center;
+     object-position: center;
 }
 
 .p-0 {
@@ -3265,6 +3274,10 @@ video {
 
   .md\:h-\[78px\] {
     height: 78px;
+  }
+
+  .md\:h-\[549px\] {
+    height: 549px;
   }
 
   .md\:min-h-0 {

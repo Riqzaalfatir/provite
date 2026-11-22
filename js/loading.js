@@ -111,7 +111,8 @@ document.addEventListener("DOMContentLoaded", () => {
     "assets/images/event/bungatengahkiri.webp",
     "assets/images/event/bungatengahkanan.webp",
 
-    // GALLERY 1
+    // GALLERY 
+    "assets/images/gallery1/aset1.webp",
     "assets/images/gallery/foto1.webp",
 
     // RSVP
