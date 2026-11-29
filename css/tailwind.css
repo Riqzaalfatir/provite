@@ -1367,6 +1367,10 @@ video {
   height: 52px;
 }
 
+.h-\[538px\] {
+  height: 538px;
+}
+
 .h-\[546px\] {
   height: 546px;
 }
@@ -1413,10 +1417,6 @@ video {
 
 .h-screen {
   height: 100vh;
-}
-
-.h-\[538px\] {
-  height: 538px;
 }
 
 .max-h-\[220px\] {
@@ -3264,6 +3264,10 @@ video {
     height: 543px;
   }
 
+  .md\:h-\[549px\] {
+    height: 549px;
+  }
+
   .md\:h-\[66px\] {
     height: 66px;
   }
@@ -3274,10 +3278,6 @@ video {
 
   .md\:h-\[78px\] {
     height: 78px;
-  }
-
-  .md\:h-\[549px\] {
-    height: 549px;
   }
 
   .md\:min-h-0 {
