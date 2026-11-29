@@ -866,6 +866,86 @@ video {
   top: 100%;
 }
 
+.-top-\[10vw\] {
+  top: -10vw;
+}
+
+.-top-\[30vw\] {
+  top: -30vw;
+}
+
+.-top-\[32vw\] {
+  top: -32vw;
+}
+
+.-top-\[31vw\] {
+  top: -31vw;
+}
+
+.-bottom-\[10vw\] {
+  bottom: -10vw;
+}
+
+.-bottom-\[20vw\] {
+  bottom: -20vw;
+}
+
+.-bottom-\[30vw\] {
+  bottom: -30vw;
+}
+
+.-bottom-\[27vw\] {
+  bottom: -27vw;
+}
+
+.-bottom-\[25vw\] {
+  bottom: -25vw;
+}
+
+.-bottom-\[40vw\] {
+  bottom: -40vw;
+}
+
+.-bottom-\[55vw\] {
+  bottom: -55vw;
+}
+
+.-bottom-\[50vw\] {
+  bottom: -50vw;
+}
+
+.-bottom-\[47vw\] {
+  bottom: -47vw;
+}
+
+.-bottom-\[46vw\] {
+  bottom: -46vw;
+}
+
+.-bottom-\[48vw\] {
+  bottom: -48vw;
+}
+
+.-bottom-\[49vw\] {
+  bottom: -49vw;
+}
+
+.right-\[3vw\] {
+  right: 3vw;
+}
+
+.right-\[1vw\] {
+  right: 1vw;
+}
+
+.-bottom-\[45vw\] {
+  bottom: -45vw;
+}
+
+.-bottom-\[43vw\] {
+  bottom: -43vw;
+}
+
 .isolate {
   isolation: isolate;
 }
@@ -964,6 +1044,10 @@ video {
 
 .z-auto {
   z-index: auto;
+}
+
+.z-\[60\] {
+  z-index: 60;
 }
 
 .col-span-1 {
@@ -1219,6 +1303,10 @@ video {
   margin-top: 9vw;
 }
 
+.-mt-\[31vw\] {
+  margin-top: -31vw;
+}
+
 .block {
   display: block;
 }
@@ -1417,6 +1505,22 @@ video {
 
 .h-screen {
   height: 100vh;
+}
+
+.h-\[396\.5px\] {
+  height: 396.5px;
+}
+
+.h-\[52\] {
+  height: 52;
+}
+
+.h-\[527\.91\] {
+  height: 527.91;
+}
+
+.h-\[527\.91px\] {
+  height: 527.91px;
 }
 
 .max-h-\[220px\] {
@@ -1669,6 +1773,50 @@ video {
 
 .w-full {
   width: 100%;
+}
+
+.w-\[32vw\] {
+  width: 32vw;
+}
+
+.w-\[42vw\] {
+  width: 42vw;
+}
+
+.w-\[2vw\] {
+  width: 2vw;
+}
+
+.w-\[38vw\] {
+  width: 38vw;
+}
+
+.w-\[37\.5vw\] {
+  width: 37.5vw;
+}
+
+.w-\[vw\] {
+  width: vw;
+}
+
+.w-\[36vw\] {
+  width: 36vw;
+}
+
+.w-\[34vw\] {
+  width: 34vw;
+}
+
+.w-\[35vw\] {
+  width: 35vw;
+}
+
+.w-\[79vw\] {
+  width: 79vw;
+}
+
+.w-\[78vw\] {
+  width: 78vw;
 }
 
 .max-w-\[300px\] {
@@ -1934,6 +2082,10 @@ video {
   overflow-y: auto;
 }
 
+.overflow-x-clip {
+  overflow-x: clip;
+}
+
 .whitespace-nowrap {
   white-space: nowrap;
 }
@@ -2176,6 +2328,10 @@ video {
 
 .bg-white\/80 {
   background-color: rgb(255 255 255 / 0.8);
+}
+
+.bg-\[\#FFCEAA\]\/\[0\.23\] {
+  background-color: rgb(255 206 170 / 0.23);
 }
 
 .object-contain {
@@ -2457,6 +2613,10 @@ video {
 
 .pt-\[9\.5vw\] {
   padding-top: 9.5vw;
+}
+
+.pb-\[31vw\] {
+  padding-bottom: 31vw;
 }
 
 .text-left {
@@ -3004,6 +3164,10 @@ video {
 
 .ease-out {
   transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+.\[clip-path\:inset\(-100vh_0_-100vh_0\)\] {
+  clip-path: inset(-100vh 0 -100vh 0);
 }
 
 .\[scrollbar-color\:\#4B3D2A_transparent\] {

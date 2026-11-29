@@ -741,7 +741,7 @@
     </section>
 
     <!--========================== EVENT DETAIL ==========================-->
-    <section id="event" class="relative w-full overflow-clip">
+    <section id="event" class="relative w-full z-30 overflow-clip">
       <!-- BACKGROUND LANGIT DIAM SAAT SCROLL -->
       <div
         class="sticky top-0 z-0 h-[100svh] w-full -mb-[100svh] pointer-events-none"
@@ -886,37 +886,6 @@
         aria-hidden="true"
         class="absolute -bottom-[31vw] -left-[4.8vw] z-[30] h-auto w-[108vw] max-w-none select-none pointer-events-none md:-bottom-[253.5px] md:-left-[150.15px] md:w-[702px]"
       />
-      <!-- ========== ORNAMENT BUNGA KIRI ========== -->
-      <img
-        src="assets/images/event/bungakiri.webp"
-        alt=""
-        aria-hidden="true"
-        class="animate-flower-left absolute -bottom-[0vw] left-0 z-[34] h-auto w-[33vw] max-w-none select-none pointer-events-none"
-      />
-
-      <!-- ========== ORNAMENT BUNGA KANAN ========== -->
-      <img
-        src="assets/images/event/bungakanan.webp"
-        alt=""
-        aria-hidden="true"
-        class="animate-flower-right absolute -bottom-[0vw] right-0 z-[35] h-auto w-[30vw] max-w-none select-none pointer-events-none"
-      />
-
-      <!-- ========== ORNAMENT BUNGA TENGAH KIRI ========== -->
-      <img
-        src="assets/images/event/bungatengahkiri.webp"
-        alt=""
-        aria-hidden="true"
-        class="animate-flower-middle-left absolute -bottom-[0vw] left-[9.5vw] z-[36] h-auto w-[70vw] max-w-none select-none pointer-events-none"
-      />
-
-      <!-- ========== ORNAMENT BUNGA TENGAH KANAN ========== -->
-      <img
-        src="assets/images/event/bungatengahkanan.webp"
-        alt=""
-        aria-hidden="true"
-        class="animate-flower-middle-right absolute -bottom-[0vw] right-[7.5vw] z-[37] h-auto w-[67vw] max-w-none select-none pointer-events-none"
-      />
 
       <!-- Aset Burung, Kupu Kupu -->
       <img
@@ -934,10 +903,40 @@
       />
     </section>
 
+    <div class="pointer-events-none relative z-30 h-0 w-full [clip-path:inset(-100vh_0_-100vh_0)]">
+  <img
+    src="assets/images/event/bungakiri.webp"
+    alt=""
+    aria-hidden="true"
+    class="animate-rsvp-flower-left absolute -bottom-[27vw] left-0 z-[34] h-auto w-[38vw] max-w-none select-none"
+  />
+    <!-- ========== ORNAMENT BUNGA KANAN ========== -->
+      <img
+        src="assets/images/event/bungakanan.webp"
+        alt=""
+        aria-hidden="true"
+        class="animate-rsvp-flower-right absolute -bottom-[25vw] right-0 z-[35] h-auto w-[34vw] max-w-none select-none pointer-events-none"
+      />
+ <!-- ========== ORNAMENT BUNGA TENGAH KIRI ========== -->
+      <img
+        src="assets/images/event/bungatengahkiri.webp"
+        alt=""
+        aria-hidden="true"
+        class="animate-flower-middle-left absolute -bottom-[43vw] left-[2vw] z-[36] h-auto w-[78vw] max-w-none select-none pointer-events-none"
+      />
+      <!-- ========== ORNAMENT BUNGA TENGAH KANAN ========== -->
+      <img
+        src="assets/images/event/bungatengahkanan.webp"
+        alt=""
+        aria-hidden="true"
+        class="animate-flower-middle-right absolute -bottom-[49vw] right-[2vw] z-[37] h-auto w-[75vw] max-w-none select-none pointer-events-none"
+      />
+</div>
+
     <!--========================== GALLERY 1 (STATIC) ==========================-->
     <section
       id="gallery1"
-      class="relative z-50 h-[538px] w-full overflow-hidden md:h-[549px]"
+      class="relative z-10 h-[527.91px]  w-full  md:h-[549px]"
     >
       <img
         src="assets/images/gallery1/aset1.webp"
@@ -945,10 +944,13 @@
         class="block h-full w-full object-cover object-center"
         draggable="false"
       />
+      <div
+        class="pointer-events-none absolute inset-0 bg-[#FFCEAA]/[0.23] mix-blend-multiply"
+      ></div>
     </section>
 
     <!--========================== RSVP ==========================-->
-    <section id="rsvp" class="relative w-full overflow-hidden">
+    <section id="rsvp" class="relative w-full  z-30">
       <!-- BACKGROUND LANGIT -->
       <img
         src="assets/images/event/langit.webp"
@@ -970,7 +972,7 @@
         src="assets/images/rsvp/bungaataskiri.webp"
         alt=""
         aria-hidden="true"
-        class="animate-rsvp-flower-left absolute left-0 -top-[1vw] z-20 h-auto w-[52vw] max-w-none select-none pointer-events-none md:w-1/2"
+        class="animate-rsvp-flower-left absolute left-0 -top-[31vw] z-30 h-auto w-[37.5vw] max-w-none select-none pointer-events-none md:w-1/2"
       />
 
       <!-- BUNGA ATAS KANAN -->
@@ -978,7 +980,7 @@
         src="assets/images/rsvp/bungaataskanan.webp"
         alt=""
         aria-hidden="true"
-        class="animate-rsvp-flower-right absolute right-0 -top-[1vw] z-20 h-auto w-[52vw] max-w-none select-none pointer-events-none md:w-1/2"
+        class="animate-rsvp-flower-right absolute right-0 -top-[31vw] z-30 h-auto w-[37.5vw] max-w-none select-none pointer-events-none md:w-1/2"
       />
 
       <!-- LAYER RSVP + KONTEN -->

@@ -1280,3 +1280,45 @@ html.desktop-iframe #openingScreen {
     padding: 0 32px;
   }
 }
+
+
+
+@keyframes swayMiddleLeft {
+  0%,
+  100% {
+    transform: rotate(-0.6deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(1.2deg) translate3d(0.4vw, 0.3vw, 0);
+  }
+}
+
+@keyframes swayMiddleRight {
+  0%,
+  100% {
+    transform: rotate(0.5deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(-1deg) translate3d(-0.4vw, 0.3vw, 0);
+  }
+}
+
+.animate-flower-middle-left {
+  transform-origin: 20% 0%;
+  animation: swayMiddleLeft 4.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  will-change: transform;
+}
+
+.animate-flower-middle-right {
+  transform-origin: 80% 0%;
+  animation: swayMiddleRight 4.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  animation-delay: -1.6s;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flower-middle-left,
+  .animate-flower-middle-right {
+    animation: none;
+  }
+}
