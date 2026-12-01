@@ -405,20 +405,27 @@
     </header>
 
     <!--========================== HERO ==========================-->
-    <section
-      id="hero"
-      class="relative w-full h-screen max-h-[calc(100vw*20/9)]"
-    >
-      <video
-        id="heroVideo"
-        src="assets/video/hero.mp4"
-        loop
-        muted
-        playsinline
-        preload="auto"
-        class="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
-      ></video>
-    </section>
+   
+<section
+  id="hero"
+  class="relative w-full h-screen max-h-[calc(100vw*20/9)]"
+>
+  <video
+    id="heroVideo"
+    src="assets/video/hero.mp4"
+    autoplay
+    loop
+    muted
+    playsinline
+    webkit-playsinline
+    preload="auto"
+    disablepictureinpicture
+    disableremoteplayback
+    poster="assets/images/hero/poster.webp"
+    class="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
+  ></video>
+</section>
+
 
     <!--========================== PROFILE ==========================-->
     <section id="profile" class="relative w-full overflow-hidden">
@@ -1173,7 +1180,7 @@
           <!-- KARTU REKENING BCA -->
           <div
             id="giftCard"
-            class="fade-up mt-[8.97vw] flex h-[16.92vw] w-[63.33vw] items-center justify-start gap-[22vw] rounded-[2.8vw] border border-white bg-white px-[2.56vw] text-left md:mt-[35px] md:h-[66px] md:w-[247px] md:gap-[24px] md:rounded-[10.92px] md:px-[18px]"
+            class="fade-up mt-[8.97vw] flex h-[16.92vw] w-[63.33vw] items-center justify-between rounded-[2.8vw] border border-white bg-white px-[2.56vw] text-left md:mt-[35px] md:h-[66px] md:w-[247px] md:rounded-[10.92px] md:px-[18px]"
             style="box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.19)"
           >
             <div class="flex items-center gap-[2.56vw] md:gap-[10px]">
@@ -1189,7 +1196,7 @@
               >
                 <p id="giftNumber">123456789</p>
                 <p id="giftBankName">BCA</p>
-                <p id="giftAccountName">Provite</p>
+                <p id="giftAccountName" >Provite</p>
               </div>
             </div>
 
