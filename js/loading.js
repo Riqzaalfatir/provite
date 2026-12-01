@@ -67,6 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const IMAGES_COMMON = [
     // LOADING SCREEN
     "assets/images/loadingscreen/provite.webp",
+    "assets/images/hero/poster.webp",
 
     // OPENING INVITATION
     "assets/images/opening/bungaatas.webp",

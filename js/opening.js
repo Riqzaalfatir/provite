@@ -75,12 +75,13 @@
     }
 
     // =====================================
-    // 3. PAUSE HERO VIDEO
-    // =====================================
-    // if (heroVideo) {
-    //   heroVideo.autoplay = false;
-    //   heroVideo.pause();
-    // }
+// 3. PAUSE HERO VIDEO
+// =====================================
+if (heroVideo) {
+  heroVideo.autoplay = false;
+  heroVideo.removeAttribute("autoplay");
+  heroVideo.pause();
+}
 
     // =====================================
     // 4. OPEN INVITATION
@@ -118,21 +119,16 @@
       document.body.style.overflow = "";
 
       window.scrollTo({ top: 0, behavior: "instant" });
+// Start Hero Video setelah Open Invitation diklik
+if (heroVideo) {
+  heroVideo.muted = true;
+  heroVideo.playsInline = true;
+  heroVideo.currentTime = 0;
 
-      // Start hero video
-      // if (heroVideo) {
-      //   heroVideo.muted = true;
-      //   heroVideo.currentTime = 0;
-
-      //   heroVideo.play().catch((err) => {
-      //     console.warn("Hero video playback:", err);
-      //   });
-      // }
-      if (heroVideo && heroVideo.paused) {
-        heroVideo.play().catch((err) => {
-          console.warn("Hero video playback:", err);
-        });
-      }
+  heroVideo.play().catch((err) => {
+    console.warn("Hero video playback:", err);
+  });
+}
 
       // Remove opening setelah animasi 900ms
       window.setTimeout(() => {
