@@ -408,22 +408,78 @@
    
 <section
   id="hero"
-  class="relative w-full h-screen max-h-[calc(100vw*20/9)]"
+  class="relative w-full h-screen max-h-[calc(100vw*20/9)] overflow-hidden [container-type:size]"
 >
-  <video
-    id="heroVideo"
-    src="assets/video/hero.mp4"
-    loop
-    muted
-    playsinline
-    webkit-playsinline
-    preload="auto"
-    disablepictureinpicture
-    disableremoteplayback
-    poster="assets/images/hero/poster.webp"
-    class="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
-  ></video>
+  <div
+    class="absolute bottom-0 left-1/2 -translate-x-1/2 aspect-[9/16] w-[max(100cqw,calc(100cqh*9/16))]"
+  >
+    <video
+      id="heroVideo"
+      src="assets/video/hero.mp4"
+      loop
+      muted
+      playsinline
+      webkit-playsinline
+      preload="auto"
+      disablepictureinpicture
+      disableremoteplayback
+      poster="assets/images/hero/poster.webp"
+      class="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
+    ></video>
+
+    <button
+      type="button"
+      id="heroGifBtn"
+      class="absolute left-1/2 -translate-x-1/2 bottom-[24%] w-[10.26%] aspect-square z-10 opacity-0 pointer-events-none transition-opacity duration-500"
+    >
+      <img
+        src="assets/gift/Black Arrow Transparant.gif"
+        alt=""
+        class="w-full h-full object-contain"
+      />
+    </button>
+  </div>
 </section>
+
+<script>
+  if (
+    window.parent !== window &&
+    window.parent.matchMedia("(min-width: 1024px)").matches
+  ) {
+    document.documentElement.classList.add("desktop-iframe");
+  }
+
+  const heroVideo = document.getElementById("heroVideo");
+  const heroGifBtn = document.getElementById("heroGifBtn");
+  const FIRST_SHOW_AT = 11.5;
+  const LOOP_SHOW_AT = 11;
+  const HIDE_BEFORE_END = 0.5;
+
+  let showAt = FIRST_SHOW_AT;
+  let lastTime = 0;
+
+  heroVideo.addEventListener("timeupdate", () => {
+    const t = heroVideo.currentTime;
+    const d = heroVideo.duration;
+
+    if (t < lastTime - 0.5) {
+      showAt = LOOP_SHOW_AT;
+    }
+    lastTime = t;
+
+    const hideAt = isFinite(d) ? d - HIDE_BEFORE_END : Infinity;
+    const show = t >= showAt && t < hideAt;
+
+    heroGifBtn.classList.toggle("opacity-0", !show);
+    heroGifBtn.classList.toggle("pointer-events-none", !show);
+  });
+
+  heroGifBtn.addEventListener("click", () => {
+    document
+      .getElementById("profile")
+      .scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+</script>
 
 
     <!--========================== PROFILE ==========================-->
